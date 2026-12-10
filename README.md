@@ -102,7 +102,7 @@ Through this project, I gained practical experience in:
 
 ## Author
 
-[Amirhossein Ashrafi]
+Amirhossein Ashrafi
 
 Advanced Computer Architecture Course
 
